@@ -1,0 +1,66 @@
+age,gender,education,country,general_concern,priority,ownership,brand,brand_custom,frequency,purpose,purpose_custom,general_issues,general_issues_custom,worry_medical_info,worry_financial_info,worry_location_info,worry_passcodes_info,worry_identity_info,worry_opinion_info,convinience_everyday_tasks,convinience_smarthome,convinience_schedule,convinience_disability,convinience_usage_patterns,convinience_reliability,convinience_autonomus,privacy_records_conv,privacy_shares_data,privacy_sensitive_info,privacy_data_policy,privacy_trust
+40-59,Female,"Postgrad education (for example Master's, PhD, other)",Europe,Somewhat concerned,Privacy,Yes,Google Homeand,,Daily,"Setting reminders or alarms,Playing music or media,Controlling other smart home devices",,Privacy (e.g. your data being shared with third-parties without consent),,1,1,4,1,1,1,5,5,4,5,4,4,3,1,1,1,3,4
+18-24,Female,Bachelor's degree,North-America,Very concerned,Privacy,Yes,"Google Homeand,Amazon's Alexa,Apple's Siri",,Daily,"Setting reminders or alarms,Playing music or media,Getting information (weather, news, etc.)",,Privacy (e.g. your data being shared with third-parties without consent),,2,5,5,4,5,3,4,4,4,5,5,3,4,3,4,5,1,2
+18-24,Male,Highschool diploma,Asia (excluding Middle-East,A little concerned,Convenience,No,,,,,,,,0,0,0,0,0,0,3,3,3,3,3,3,3,3,3,3,3,3
+18-24,Female,College graduate,Europe,Somewhat concerned,Privacy,Yes,"Google Homeand,Apple's Siri,Microsoft's Cortana",,Daily,"Setting reminders or alarms,Playing music or media,Getting information (weather, news, etc.)",,Privacy (e.g. your data being shared with third-parties without consent),,2,3,4,3,4,2,4,4,4,5,4,3,3,3,3,4,4,2
+18-24,Female,Highschool diploma,Europe,Very concerned,Privacy,Yes,Apple's Siri,,Daily,"Setting reminders or alarms,Playing music or media,Getting information (weather, news, etc.)",,Privacy (e.g. your data being shared with third-parties without consent),,5,5,5,5,5,5,3,3,4,3,2,2,3,4,2,4,1,4
+40-59,Female,Bachelor's degree,Middle-East,Very concerned,Privacy,No,,,,,,,,0,0,0,0,0,0,4,1,1,4,4,1,2,5,5,5,5,1
+40-59,Female,"Postgrad education (for example Master's, PhD, other)",Middle-East,"I know I should be concerned, but I'm not",Convenience,Yes,Apple's Siri,,Occasionally,"Getting information (weather, news, etc.),Maintain social contact (e.g. sending a message or making a call)",,,,2,2,4,4,2,2,4,4,4,5,5,4,2,4,4,4,4,5
+18-24,Male,Highschool diploma,South-America,Very concerned,Privacy,No,,,,,,,,0,0,0,0,0,0,4,4,2,5,5,5,5,4,4,2,1,3
+18-24,Female,Highschool diploma,Europe,A little concerned,Convenience,No,,,,,,,,0,0,0,0,0,0,5,4,5,5,4,2,3,4,2,1,2,1
+18-24,Female,College graduate,Asia (excluding Middle-East,A little concerned,Privacy,Yes,Apple's Siri,,Never,"Getting information (weather, news, etc.)",,Privacy (e.g. your data being shared with third-parties without consent),,1,5,5,5,5,2,2,3,3,5,2,3,2,4,4,4,3,3
+18-24,Male,Bachelor's degree,Europe,Not at all concerned,Privacy,No,,,,,,,,0,0,0,0,0,0,4,3,2,4,5,3,1,4,4,5,1,1
+18-24,Male,Highschool diploma,Europe,Somewhat concerned,Convenience,Yes,Other,Samsung Bixby,Occasionally,"Setting reminders or alarms,Getting information (weather, news, etc.)",,Accuracy of information,,2,2,4,2,4,2,4,4,4,2,3,4,3,3,4,4,2,3
+40-59,Male,"Postgrad education (for example Master's, PhD, other)",Europe,Somewhat concerned,Convenience,Yes,Google Homeand,,Daily,"Setting reminders or alarms,Playing music or media,Controlling other smart home devices,Getting information (weather, news, etc.)",,Government regulation,,3,3,3,3,3,3,5,5,5,5,5,5,5,4,3,4,4,5
+18-24,Male,Bachelor's degree,Europe,Somewhat concerned,Privacy,Yes,"Amazon's Alexa,Apple's Siri",,Weekly,"Playing music or media,Controlling other smart home devices",,Intellectual property/copyright,,1,0,0,0,0,0,4,3,3,5,2,4,3,1,1,2,3,4
+18-24,Male,College graduate,Europe,Very concerned,Privacy,No,,,,,,,,0,0,0,0,0,0,2,2,5,3,1,3,4,5,4,4,2,1
+18-24,Male,Highschool diploma,Europe,Very concerned,Privacy,No,,,,,,,,0,0,0,0,0,0,4,5,3,4,3,3,1,4,5,5,4,1
+40-59,Female,Other,Other,Very concerned,Convenience,No,,,,,,,,0,0,0,0,0,0,3,4,3,4,4,4,2,4,4,4,2,2
+18-24,Male,Highschool diploma,Europe,Somewhat concerned,Convenience,No,,,,,,,,0,0,0,0,0,0,2,3,2,4,4,3,3,5,5,5,2,1
+18-24,Male,College graduate,Europe,Not at all concerned,Privacy,No,,,,,,,,0,0,0,0,0,0,2,2,2,3,4,5,3,3,2,2,1,2
+18-24,Female,Highschool diploma,Europe,Very concerned,Privacy,No,,,,,,,,0,0,0,0,0,0,1,1,1,4,2,3,1,4,5,5,4,1
+18-24,Female,Bachelor's degree,Middle-East,A little concerned,Privacy,Yes,Apple's Siri,,Weekly,"Playing music or media,Getting information (weather, news, etc.),Maintain social contact (e.g. sending a message or making a call)",,,,1,1,2,1,2,2,4,4,3,5,4,4,3,3,4,3,3,4
+18-24,Male,Highschool diploma,Asia (excluding Middle-East,Very concerned,Privacy,No,,,,,,,,0,0,0,0,0,0,3,3,3,2,3,3,3,5,5,5,5,2
+18-24,Female,Highschool diploma,Asia (excluding Middle-East,Very concerned,Privacy,Yes,"Google Homeand,Apple's Siri",,Daily,"Setting reminders or alarms,Playing music or media,Controlling other smart home devices",,Accuracy of information,,2,2,2,2,2,1,4,3,4,4,4,3,4,1,1,2,2,2
+18-24,Female,Bachelor's degree,Europe,Very concerned,Privacy,No,,,,,,,,0,0,0,0,0,0,3,4,1,5,3,3,1,5,5,5,2,1
+18-24,Female,Bachelor's degree,Europe,Somewhat concerned,Convenience,Yes,Apple's Siri,,Never,,,Privacy (e.g. your data being shared with third-parties without consent),,4,5,5,5,4,3,3,3,3,3,3,3,3,4,4,4,4,1
+25-39,Female,Bachelor's degree,Middle-East,Very concerned,Privacy,No,,,,,,,,0,0,0,0,0,0,5,5,5,5,5,5,5,5,3,5,4,2
+18-24,Female,Bachelor's degree,Europe,Somewhat concerned,Convenience,Yes,"Google Homeand,Amazon's Alexa,Apple's Siri",,Daily,"Setting reminders or alarms,Playing music or media,Getting information (weather, news, etc.)",,Privacy (e.g. your data being shared with third-parties without consent),,4,2,4,4,4,1,4,4,4,4,2,3,3,4,3,4,2,3
+18-24,Male,Highschool diploma,Asia (excluding Middle-East,A little concerned,Convenience,Yes,"Amazon's Alexa,Apple's Siri",,Daily,"Setting reminders or alarms,Playing music or media,Getting information (weather, news, etc.)",,Accuracy of information,,2,2,3,3,2,2,2,1,2,3,3,3,3,3,2,2,4,5
+25-39,Female,"Postgrad education (for example Master's, PhD, other)",Prefer not to say,Somewhat concerned,Convenience,No,,,,,,,,0,0,0,0,0,0,1,1,1,4,2,2,1,4,5,4,2,1
+18-24,Female,Bachelor's degree,Europe,A little concerned,Convenience,Yes,Apple's Siri,,Never,,,Privacy (e.g. your data being shared with third-parties without consent),,2,4,4,4,3,2,3,3,3,5,3,2,3,1,2,4,1,3
+25-39,Female,College graduate,Europe,"I know I should be concerned, but I'm not",Convenience,No,,,,,,,,0,0,0,0,0,0,3,4,3,5,3,3,4,5,4,2,3,1
+18-24,Female,Highschool diploma,Europe,Somewhat concerned,Convenience,Yes,Apple's Siri,,Never,Other (please specify),niks ik gebruik me vingers gewoon,Accuracy of information,,1,1,2,2,2,1,3,3,3,4,3,3,2,2,2,3,1,4
+18-24,Female,Bachelor's degree,Asia (excluding Middle-East,A little concerned,Convenience,No,,,,,,,,0,0,0,0,0,0,3,4,4,3,3,3,4,3,3,2,1,4
+25-39,Female,Bachelor's degree,North-America,Very concerned,Privacy,Yes,Apple's Siri,,Occasionally,Setting reminders or alarms,,Privacy (e.g. your data being shared with third-parties without consent),,5,5,5,5,5,5,2,1,1,4,2,1,1,5,4,5,3,5
+40-59,Male,"Postgrad education (for example Master's, PhD, other)",Other,Not at all concerned,Convenience,No,,,,,,,,0,0,0,0,0,0,3,3,3,5,3,3,1,1,5,5,3,1
+18-24,Female,Bachelor's degree,Other,Very concerned,Privacy,Yes,"Amazon's Alexa,Apple's Siri,Microsoft's Cortana",,Occasionally,"Playing music or media,Controlling other smart home devices,Getting information (weather, news, etc.)",,Privacy (e.g. your data being shared with third-parties without consent),,4,4,5,4,5,5,4,4,4,5,2,2,2,4,4,4,5,1
+60-79,Male,"Postgrad education (for example Master's, PhD, other)",Other,Somewhat concerned,Privacy,Yes,Google Homeand,,Occasionally,Controlling other smart home devices,,Privacy (e.g. your data being shared with third-parties without consent),,3,3,3,3,3,3,3,3,3,3,3,3,1,2,3,1,4,2
+18-24,Female,Highschool diploma,Europe,Somewhat concerned,Convenience,No,,,,,,,,0,0,0,0,0,0,1,2,2,4,3,2,2,4,4,3,1,4
+18-24,Female,College graduate,Europe,Somewhat concerned,Convenience,Yes,Other,,Daily,"Setting reminders or alarms,Playing music or media,Controlling other smart home devices,Getting information (weather, news, etc.)",,Privacy (e.g. your data being shared with third-parties without consent),,1,4,5,2,5,5,5,5,5,5,2,4,2,5,4,5,3,2
+18-24,Male,Bachelor's degree,Europe,Somewhat concerned,Convenience,No,,,,,,,,0,0,0,0,0,0,4,3,4,5,4,2,2,2,1,5,4,4
+18-24,Male,Highschool diploma,Europe,A little concerned,Privacy,No,,,,,,,,0,0,0,0,0,0,1,1,1,1,1,1,1,1,5,5,5,1
+60-79,Female,Bachelor's degree,Europe,A little concerned,Convenience,Yes,Other,,Weekly,"Playing music or media,Getting information (weather, news, etc.)",,Privacy (e.g. your data being shared with third-parties without consent),,4,4,4,4,4,4,5,3,3,5,2,4,5,5,3,5,3,3
+18-24,Male,Highschool diploma,Europe,"I know I should be concerned, but I'm not",Convenience,No,,,,,,,,0,0,0,0,0,0,4,4,5,5,4,3,5,2,4,2,3,4
+18-24,Female,Highschool diploma,Europe,Somewhat concerned,Convenience,No,,,,,,,,0,0,0,0,0,0,2,3,3,5,3,3,1,3,3,3,3,3
+18-24,Male,"Postgrad education (for example Master's, PhD, other)",North-America,Very concerned,Privacy,Yes,"Amazon's Alexa,Apple's Siri",,Occasionally,"Getting information (weather, news, etc.)",,Privacy (e.g. your data being shared with third-parties without consent),,3,4,5,5,5,5,2,4,1,4,3,3,2,4,4,4,4,2
+18-24,Female,College graduate,Europe,Somewhat concerned,Convenience,No,,,,,,,,0,0,0,0,0,0,2,3,1,4,2,1,1,5,5,5,1,1
+18-24,Female,Bachelor's degree,Europe,Somewhat concerned,Convenience,No,,,,,,,,0,0,0,0,0,0,4,4,5,5,3,3,2,3,5,5,4,1
+18-24,Female,Highschool diploma,Europe,A little concerned,Privacy,Yes,Other,,Daily,"Setting reminders or alarms,Playing music or media,Getting information (weather, news, etc.)",,Privacy (e.g. your data being shared with third-parties without consent),,2,4,3,4,3,4,4,3,3,4,4,3,3,5,4,4,2,2
+18-24,Male,Bachelor's degree,Europe,Somewhat concerned,Convenience,No,,,,,,,,0,0,0,0,0,0,5,4,4,3,4,2,3,2,5,5,2,2
+25-39,Female,"Postgrad education (for example Master's, PhD, other)",Prefer not to say,A little concerned,Privacy,Yes,Other,,Weekly,"Setting reminders or alarms,Playing music or media,Getting information (weather, news, etc.)",,Accuracy of information,,1,3,4,1,1,1,1,4,4,4,4,4,4,2,2,2,1,3
+18-24,Female,College graduate,Other,A little concerned,Privacy,No,,,,,,,,0,0,0,0,0,0,5,5,4,5,4,3,3,4,4,1,3,2
+18-24,Female,Highschool diploma,Other,Very concerned,Privacy,No,,,,,,,,0,0,0,0,0,0,4,4,4,4,4,3,3,4,3,5,5,3
+18-24,Female,Bachelor's degree,Europe,A little concerned,Convenience,Yes,Other,,Occasionally,"Setting reminders or alarms,Playing music or media,Getting information (weather, news, etc.)",,Government regulation,,4,4,5,4,4,4,4,3,5,5,4,4,4,5,4,3,4,2
+18-24,Female,Bachelor's degree,Europe,A little concerned,Convenience,No,,,,,,,,0,0,0,0,0,0,3,3,3,5,3,3,3,3,3,3,3,3
+18-24,Male,Other,Europe,Somewhat concerned,Privacy,No,,,,,,,,0,0,0,0,0,0,4,5,4,5,1,1,2,4,4,5,5,2
+18-24,Female,Bachelor's degree,Other,A little concerned,Convenience,Yes,Other,,Weekly,"Setting reminders or alarms,Playing music or media,Getting information (weather, news, etc.)",,Government regulation,,4,4,5,4,5,4,5,4,3,5,5,5,4,5,5,5,5,3
+,,Bachelor's degree,Other,Somewhat concerned,Convenience,Yes,Other,Siri,Occasionally,Other (please specify),Answering phone calls,Accuracy of information,,3,3,0,4,4,3,4,5,4,5,4,3,2,4,4,4,1,2
+18-24,Female,Bachelor's degree,Other,"I know I should be concerned, but I'm not",Convenience,Yes,Other,,Never,Playing music or media,,Utility,,2,3,3,3,2,1,2,4,2,4,3,2,3,2,2,2,3,2
+,,,,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+18-24,Female,Bachelor's degree,Other,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+18-24,Male,Highschool diploma,South-America,Somewhat concerned,Convenience,Yes,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+18-24,Female,Bachelor's degree,Other,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+18-24,Male,College graduate,Other,A little concerned,Privacy,Yes,Other,Siri,Weekly,"Setting reminders or alarms,Getting information (weather, news, etc.)",,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+40-59,Female,Bachelor's degree,Other,Somewhat concerned,Privacy,Yes,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+,,,,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
